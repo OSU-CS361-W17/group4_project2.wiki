@@ -6,3 +6,6 @@ Our target users are people who are 8-27 years old. They are interested in playi
 
 # Persona:
 Albie Lee, who is a smart 16 years old boy. He is studying at a High school in Corvallis. He likes playing games sharing with his friends. He plays web site games for 1 or 2 hours every day. He played many games so he can learn to play new games quickly. He prefers to be led through tutorial rather than reading a boring manual. 
+
+## Designs: 
+TBC
