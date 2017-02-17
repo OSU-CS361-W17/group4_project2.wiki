@@ -8,7 +8,11 @@ Our target users are people who are 8-27 years old. They are interested in playi
 Albie Lee, who is a smart 16 years old boy. He is studying at a High school in Corvallis. He likes playing games and sharing with his friends. He plays web site games for 1 or 2 hours every day. He played many games so he can learn to play new games quickly. He prefers to be led through tutorial rather than reading a boring manual. 
 
 ## 3 Best Designs: 
-TBC
+1. Mouse click to placed/fired.
+
+2. Text box shows log information.
+
+3. 
 
 ## Paper Prototype
  Regular:
