@@ -1,0 +1,2 @@
+## Target Platform
+We decided to choose the most common 16:9 standard screen (based on statistic from RapidTables) laptop/desktop computers as our target platform. The game would be rendered in Chrome for Windows 7 and Windows 10. Mouse, touchpad or keyboard would  be users' input method. 
