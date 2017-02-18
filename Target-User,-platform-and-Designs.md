@@ -15,8 +15,9 @@ Albie Lee, who is a smart 16 years old boy. He is studying at a High school in C
 3. Side Bar options (from GM3)
 
 ## Paper Prototype
- Regular:
+![](https://cdn.discordapp.com/attachments/280771904221216768/282358978715975680/image.jpg)
+ Regular: When playing, mouse clicks as selecting cell. But also places button.
 
- Blank:
+ Blank: Before Game starts, player should place all ships. Use mouse to select cell, then use fire button to fire.
  
  Error: Error shows as Alert() window
